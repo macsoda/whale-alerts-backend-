@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-03T19:55:26.821Z",
-  "count": 64,
+  "lastUpdated": "2026-12-04T10:02:38.663Z",
+  "count": 62,
   "minValueUsd": 100000,
   "activities": [
     {
@@ -86,34 +86,6 @@
       "hash": "0x8d11168633698a9afa37bf49be14242506d0abc9a9f9d9e8a77659fbb7e14315",
       "from": "0x33566c9d8be6cf0b23795e0d380e112be9d75836",
       "to": "0xff341626feb4bbfd84115f32f966903fa5537458"
-    },
-    {
-      "id": "fund-0x0d33f1c7068b21-USDC",
-      "timestamp": 1794511607000,
-      "fund": "Galaxy Digital",
-      "logo": "🌌",
-      "type": "Investment Firm",
-      "action": "buy",
-      "symbol": "USDC",
-      "amount": 300000,
-      "amountUsd": 300000,
-      "hash": "0x0d33f1c7068b2179aa4797d62a6b7376f827ac50200cea8bfeed632a26537234",
-      "from": "0x16f6d15381bee4a25b25f0d1c4161b78f7f21fde",
-      "to": "0x33566c9d8be6cf0b23795e0d380e112be9d75836"
-    },
-    {
-      "id": "fund-0x414f431164046b-USDT",
-      "timestamp": 1794505259000,
-      "fund": "Galaxy Digital",
-      "logo": "🌌",
-      "type": "Investment Firm",
-      "action": "sell",
-      "symbol": "USDT",
-      "amount": 2500000,
-      "amountUsd": 2500000,
-      "hash": "0x414f431164046bb1752990ca2b9959667093a93bd576d565a11f2c2af6d1b013",
-      "from": "0x33566c9d8be6cf0b23795e0d380e112be9d75836",
-      "to": "0xafc76612f7fa0ce84abb885899096bf8a78a79c4"
     },
     {
       "id": "fund-0x2994ee05c68bf8-USDC",
