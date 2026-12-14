@@ -1,8 +1,36 @@
 {
-  "lastUpdated": "2026-12-13T22:34:33.411Z",
+  "lastUpdated": "2026-12-14T10:10:03.141Z",
   "count": 67,
   "minValueUsd": 100000,
   "activities": [
+    {
+      "id": "fund-0x7a93a2524e76ca-USDT",
+      "timestamp": 1797242315000,
+      "fund": "DWF Labs",
+      "logo": "🔷",
+      "type": "Market Maker",
+      "action": "sell",
+      "symbol": "USDT",
+      "amount": 150000,
+      "amountUsd": 150000,
+      "hash": "0x7a93a2524e76cad0b5ff006f18edf44ab4ff48e7ac2c19d543d979d636b40a2e",
+      "from": "0x53c902a9ef069f3b85e5e71f918c4d582f3063fa",
+      "to": "0x0c8a8f5f245f84c91fb0e57ec3eb54b2d6d25f3e"
+    },
+    {
+      "id": "fund-0xebc3f353b83333-USDT",
+      "timestamp": 1797211487000,
+      "fund": "DWF Labs",
+      "logo": "🔷",
+      "type": "Market Maker",
+      "action": "buy",
+      "symbol": "USDT",
+      "amount": 1000000,
+      "amountUsd": 1000000,
+      "hash": "0xebc3f353b8333322f489de79ec3e006e46f397112fbf56d48b7787a928b7b242",
+      "from": "0x18e296053cbdf986196903e889b7dca7a73882f6",
+      "to": "0x53c902a9ef069f3b85e5e71f918c4d582f3063fa"
+    },
     {
       "id": "fund-0x070d7aa4400e82-USDT",
       "timestamp": 1797173771000,
@@ -58,34 +86,6 @@
       "hash": "0x5ab60022f27f7dceb89861d326aa5713eb75898ac65921915fb8263f8ecfeefd",
       "from": "0x53c902a9ef069f3b85e5e71f918c4d582f3063fa",
       "to": "0x76101de61cf5ff849c38d7159e2fb74f79b4c622"
-    },
-    {
-      "id": "fund-0x8deaa1f40637b8-USDT",
-      "timestamp": 1796932619000,
-      "fund": "DWF Labs",
-      "logo": "🔷",
-      "type": "Market Maker",
-      "action": "sell",
-      "symbol": "USDT",
-      "amount": 5000000,
-      "amountUsd": 5000000,
-      "hash": "0x8deaa1f40637b827a4621d9938d1dfdc95575624b1a9544dc7e54f2275773e2d",
-      "from": "0x53c902a9ef069f3b85e5e71f918c4d582f3063fa",
-      "to": "0x9bc7c51079851a71059e598d49e40bc2ece10400"
-    },
-    {
-      "id": "fund-0x2edcb0ec1c2dd1-USDT",
-      "timestamp": 1796931407000,
-      "fund": "DWF Labs",
-      "logo": "🔷",
-      "type": "Market Maker",
-      "action": "buy",
-      "symbol": "USDT",
-      "amount": 4999999.4,
-      "amountUsd": 4999999.4,
-      "hash": "0x2edcb0ec1c2dd16e86b397f6e115c29ed48da8b540a2e47328a3e13bc35f7f3c",
-      "from": "0x6781b0098e3238caeede00647c9b69dd98a86a83",
-      "to": "0x53c902a9ef069f3b85e5e71f918c4d582f3063fa"
     },
     {
       "id": "fund-0x10e3fff22438b3-USDC",
