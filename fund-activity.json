@@ -1,8 +1,22 @@
 {
-  "lastUpdated": "2026-12-16T03:08:03.140Z",
-  "count": 69,
+  "lastUpdated": "2026-12-16T14:12:32.878Z",
+  "count": 70,
   "minValueUsd": 100000,
   "activities": [
+    {
+      "id": "fund-0x7cc83586b74321-USDT",
+      "timestamp": 1797427751000,
+      "fund": "DWF Labs",
+      "logo": "🔷",
+      "type": "Market Maker",
+      "action": "sell",
+      "symbol": "USDT",
+      "amount": 1000000,
+      "amountUsd": 1000000,
+      "hash": "0x7cc83586b74321640fcb025246c9b5a2e9de760281811c194d6d971edf85df66",
+      "from": "0x53c902a9ef069f3b85e5e71f918c4d582f3063fa",
+      "to": "0xa51209416a550d08586656417d864b1d107b433e"
+    },
     {
       "id": "fund-0x23a79642d759b1-USDT",
       "timestamp": 1797352127000,
